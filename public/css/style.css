@@ -1,0 +1,489 @@
+/* Custom CSS for AgroShop */
+
+:root {
+    --primary-green: #28a745;
+    --secondary-green: #20c997;
+    --dark-green: #155724;
+    --light-green: #d4edda;
+    --gradient-primary: linear-gradient(135deg, #28a745, #20c997);
+    --gradient-secondary: linear-gradient(135deg, #17a2b8, #007bff);
+}
+
+/* General Styles */
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    line-height: 1.6;
+}
+
+.section-content {
+    min-height: calc(100vh - 200px);
+}
+
+/* Header Styles */
+.top-bar {
+    font-size: 0.85rem;
+}
+
+.navbar-brand {
+    font-size: 1.5rem;
+}
+
+.navbar-nav .nav-link {
+    font-weight: 500;
+    transition: color 0.3s ease;
+}
+
+.navbar-nav .nav-link:hover {
+    color: var(--primary-green) !important;
+}
+
+/* Hero Section */
+.hero-slide {
+    position: relative;
+    overflow: hidden;
+}
+
+.hero-slide::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: rgba(0, 0, 0, 0.1);
+    z-index: 1;
+}
+
+.hero-slide .container {
+    position: relative;
+    z-index: 2;
+}
+
+/* Card Styles */
+.card {
+    transition: all 0.3s ease;
+    border: none;
+    border-radius: 15px;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.15) !important;
+}
+
+.card-img-top {
+    border-radius: 15px 15px 0 0;
+    height: 200px;
+    object-fit: cover;
+}
+
+/* Category Cards */
+.category-card {
+    cursor: pointer;
+    background: linear-gradient(135deg, #f8f9fa, #e9ecef);
+    transition: all 0.3s ease;
+}
+
+.category-card:hover {
+    background: var(--gradient-primary);
+    color: white !important;
+}
+
+.category-card .card-body {
+    padding: 2rem;
+    text-align: center;
+}
+
+.category-card i {
+    font-size: 3rem;
+    margin-bottom: 1rem;
+    color: var(--primary-green);
+    transition: color 0.3s ease;
+}
+
+.category-card:hover i {
+    color: white;
+}
+
+/* Product Cards */
+.product-card {
+    cursor: pointer;
+    height: 100%;
+}
+
+.product-card .card-img-top {
+    height: 250px;
+}
+
+.product-price {
+    font-size: 1.25rem;
+    font-weight: bold;
+    color: var(--primary-green);
+}
+
+.product-unit {
+    font-size: 0.9rem;
+    color: #6c757d;
+}
+
+.stock-badge {
+    position: absolute;
+    top: 10px;
+    right: 10px;
+    z-index: 10;
+}
+
+/* News Cards */
+.news-card {
+    cursor: pointer;
+    height: 100%;
+}
+
+.news-card .card-img-top {
+    height: 200px;
+}
+
+.news-meta {
+    font-size: 0.85rem;
+    color: #6c757d;
+}
+
+.news-tags .badge {
+    font-size: 0.75rem;
+    margin-right: 0.25rem;
+}
+
+.featured-badge {
+    position: absolute;
+    top: 10px;
+    left: 10px;
+    z-index: 10;
+}
+
+/* Buttons */
+.btn {
+    border-radius: 25px;
+    padding: 0.5rem 1.5rem;
+    font-weight: 500;
+    transition: all 0.3s ease;
+}
+
+.btn-success {
+    background: var(--gradient-primary);
+    border: none;
+}
+
+.btn-success:hover {
+    background: var(--dark-green);
+    transform: translateY(-2px);
+    box-shadow: 0 5px 15px rgba(40, 167, 69, 0.4);
+}
+
+.btn-outline-success {
+    border: 2px solid var(--primary-green);
+    color: var(--primary-green);
+}
+
+.btn-outline-success:hover {
+    background: var(--primary-green);
+    border-color: var(--primary-green);
+    transform: translateY(-2px);
+}
+
+/* Search Bar */
+.input-group .form-control {
+    border-radius: 25px 0 0 25px;
+    border-right: none;
+}
+
+.input-group .btn {
+    border-radius: 0 25px 25px 0;
+    border-left: none;
+}
+
+/* Pagination */
+.pagination .page-link {
+    border: none;
+    color: var(--primary-green);
+    margin: 0 0.2rem;
+    border-radius: 50%;
+    width: 40px;
+    height: 40px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.pagination .page-link:hover {
+    background: var(--light-green);
+    color: var(--dark-green);
+}
+
+.pagination .page-item.active .page-link {
+    background: var(--primary-green);
+    border-color: var(--primary-green);
+}
+
+/* Loading Spinner */
+#loadingSpinner {
+    position: fixed;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    z-index: 9999;
+}
+
+/* Modal Styles */
+.modal-content {
+    border: none;
+    border-radius: 15px;
+}
+
+.modal-header {
+    border-bottom: none;
+    padding-bottom: 0;
+}
+
+.modal-footer {
+    border-top: none;
+    padding-top: 0;
+}
+
+/* Product Detail Modal */
+.product-image-lg {
+    height: 300px;
+    object-fit: cover;
+    border-radius: 15px;
+}
+
+.product-info-item {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0.5rem 0;
+    border-bottom: 1px solid #e9ecef;
+}
+
+.product-info-item:last-child {
+    border-bottom: none;
+}
+
+/* News Detail Modal */
+.news-image-lg {
+    height: 250px;
+    object-fit: cover;
+    border-radius: 15px;
+}
+
+.news-content {
+    line-height: 1.8;
+}
+
+.news-content h2 {
+    color: var(--primary-green);
+    font-size: 1.5rem;
+    margin-top: 2rem;
+    margin-bottom: 1rem;
+}
+
+.news-content h3 {
+    color: var(--dark-green);
+    font-size: 1.25rem;
+    margin-top: 1.5rem;
+    margin-bottom: 0.75rem;
+}
+
+.news-content ul {
+    margin-left: 1.5rem;
+}
+
+/* Filter Section */
+.filter-section {
+    background: #f8f9fa;
+    border-radius: 15px;
+    padding: 1.5rem;
+    margin-bottom: 2rem;
+}
+
+/* Footer */
+footer {
+    background: #212529 !important;
+}
+
+footer .social-links a {
+    display: inline-block;
+    width: 40px;
+    height: 40px;
+    line-height: 40px;
+    text-align: center;
+    border-radius: 50%;
+    background: var(--primary-green);
+    color: white !important;
+    transition: all 0.3s ease;
+}
+
+footer .social-links a:hover {
+    background: var(--dark-green);
+    transform: translateY(-3px);
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+    .hero-slide {
+        height: 300px !important;
+    }
+
+    .hero-slide h1 {
+        font-size: 2rem !important;
+    }
+
+    .hero-slide .fa-10x {
+        font-size: 5rem !important;
+    }
+
+    .category-card .card-body {
+        padding: 1.5rem;
+    }
+
+    .category-card i {
+        font-size: 2rem;
+    }
+
+    .display-4 {
+        font-size: 2rem !important;
+    }
+
+    .display-5 {
+        font-size: 1.5rem !important;
+    }
+}
+
+@media (max-width: 576px) {
+    .hero-slide {
+        height: 250px !important;
+    }
+
+    .hero-slide h1 {
+        font-size: 1.5rem !important;
+    }
+
+    .btn-lg {
+        padding: 0.5rem 1rem;
+        font-size: 1rem;
+    }
+
+    .card-img-top {
+        height: 150px;
+    }
+
+    .product-card .card-img-top {
+        height: 200px;
+    }
+}
+
+/* Animations */
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.fade-in {
+    animation: fadeIn 0.5s ease-out;
+}
+
+@keyframes slideInLeft {
+    from {
+        opacity: 0;
+        transform: translateX(-30px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateX(0);
+    }
+}
+
+.slide-in-left {
+    animation: slideInLeft 0.6s ease-out;
+}
+
+@keyframes slideInUp {
+    from {
+        opacity: 0;
+        transform: translateY(30px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.slide-in-up {
+    animation: slideInUp 0.6s ease-out;
+}
+
+/* Utility Classes */
+.text-gradient {
+    background: var(--gradient-primary);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+}
+
+.bg-gradient-custom {
+    background: var(--gradient-primary);
+}
+
+.shadow-custom {
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+}
+
+.border-radius-custom {
+    border-radius: 15px;
+}
+
+/* Contact Form */
+#contactForm .form-control:focus {
+    border-color: var(--primary-green);
+    box-shadow: 0 0 0 0.2rem rgba(40, 167, 69, 0.25);
+}
+
+/* Success Messages */
+.alert-success {
+    background: var(--light-green);
+    border-color: var(--primary-green);
+    color: var(--dark-green);
+    border-radius: 15px;
+}
+
+/* Product Grid Animations */
+.product-grid-enter {
+    opacity: 0;
+    transform: scale(0.8);
+}
+
+.product-grid-enter-active {
+    opacity: 1;
+    transform: scale(1);
+    transition: all 0.3s ease;
+}
+
+/* News Grid Animations */
+.news-grid-enter {
+    opacity: 0;
+    transform: translateY(20px);
+}
+
+.news-grid-enter-active {
+    opacity: 1;
+    transform: translateY(0);
+    transition: all 0.3s ease;
+}

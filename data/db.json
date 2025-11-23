@@ -1,0 +1,159 @@
+{
+  "products": [
+    {
+      "id": "cafd79f40d92d4aa28e5",
+      "name": "NPK DOXACO 21-21-21+ME",
+      "description": "Phân bón tổng hợp dạng bột cao cấp, kết hợp ba dưỡng chất đa lượng với hệ vi lượng ME giúp cây sầu riêng phát triển toàn diện.",
+      "price": 280000,
+      "unit": "bao 25kg",
+      "categoryId": "921bf16e3420ed5d16cd",
+      "image": "/images/products/npk-doxaco.jpg",
+      "inStock": true,
+      "stockQuantity": 150,
+      "manufacturer": "DOXACO",
+      "activeIngredient": "N: 21%, P2O5: 21%, K2O: 21% + ME",
+      "usage": "Bón gốc 300-500g/cây, hòa tan với nước tưới 2-3 lần/tháng",
+      "createdAt": "2025-11-23T15:31:33.648Z"
+    },
+    {
+      "id": "153057521ff7a3e20e06",
+      "name": "NPK DOXACO 8-52-17+ME",
+      "description": "Tạo mầm khỏe, nuôi rễ mạnh, sẵn sàng bung bông trúng vụ. Công thức lân cao đặc biệt cho giai đoạn ra hoa.",
+      "price": 320000,
+      "unit": "bao 25kg",
+      "categoryId": "921bf16e3420ed5d16cd",
+      "image": "/images/products/npk-8-52-17.jpg",
+      "inStock": true,
+      "stockQuantity": 120,
+      "manufacturer": "DOXACO",
+      "activeIngredient": "N: 8%, P2O5: 52%, K2O: 17% + ME",
+      "usage": "Bón trước ra hoa 15-20 ngày, 200-300g/cây trưởng thành",
+      "createdAt": "2025-11-23T15:31:33.648Z"
+    },
+    {
+      "id": "738f04eabeac82b83f57",
+      "name": "Haifa MKP 0-52-34",
+      "description": "Phân bón lá cao cấp của Israel giúp tạo mầm hoa, ra rễ mạnh, làm già bộ lá. Tan hoàn toàn, không tạp chất.",
+      "price": 450000,
+      "unit": "bao 25kg",
+      "categoryId": "921bf16e3420ed5d16cd",
+      "image": "/images/products/haifa-mkp.jpg",
+      "inStock": true,
+      "stockQuantity": 80,
+      "manufacturer": "Haifa - Israel",
+      "activeIngredient": "P2O5: 52%, K2O: 34%",
+      "usage": "Phun lá 2-3g/lít nước, 7-10 ngày/lần",
+      "createdAt": "2025-11-23T15:31:33.648Z"
+    },
+    {
+      "id": "7518412eb8d98a2842b2",
+      "name": "Poly-Feed 30-20-10+ME",
+      "description": "Phân bón lá siêu đậm đặc giúp cây ra chồi mạnh, nuôi trái lớn nhanh. Hệ vi lượng dạng chelate dễ hấp thu.",
+      "price": 380000,
+      "unit": "bao 25kg",
+      "categoryId": "921bf16e3420ed5d16cd",
+      "image": "/images/products/poly-feed.jpg",
+      "inStock": true,
+      "stockQuantity": 90,
+      "manufacturer": "Haifa - Israel",
+      "activeIngredient": "N: 30%, P2O5: 20%, K2O: 10% + ME",
+      "usage": "Phun lá 2-3g/lít nước, bón gốc 300-400g/cây",
+      "createdAt": "2025-11-23T15:31:33.648Z"
+    },
+    {
+      "id": "6df843675ea2442c7d2e",
+      "name": "Nova Pekacid 0-60-20",
+      "description": "Phân bón hỗn hợp NPK với hàm lượng lân cao, kích thích phân hóa mầm hoa, thúc đẩy cây ra hoa đồng loạt.",
+      "price": 420000,
+      "unit": "bao 25kg",
+      "categoryId": "921bf16e3420ed5d16cd",
+      "image": "/images/products/nova-pekacid.jpg",
+      "inStock": true,
+      "stockQuantity": 70,
+      "manufacturer": "Nova",
+      "activeIngredient": "P2O5: 60%, K2O: 20%",
+      "usage": "Phun lá 1-2g/lít nước, giai đoạn chuẩn bị ra hoa",
+      "createdAt": "2025-11-23T15:31:33.648Z"
+    }
+  ],
+  "categories": [
+    {
+      "id": "921bf16e3420ed5d16cd",
+      "name": "Dinh dưỡng cây trồng",
+      "description": "Phân bón NPK, phân lá, vi lượng giúp cây phát triển khỏe mạnh",
+      "image": "/images/categories/nutrition.jpg",
+      "createdAt": "2025-11-23T15:31:33.648Z"
+    },
+    {
+      "id": "a1529bd25c427eff9b34",
+      "name": "Thuốc bảo vệ thực vật",
+      "description": "Thuốc trừ sâu, thuốc trừ nấm, thuốc diệt cỏ an toàn hiệu quả",
+      "image": "/images/categories/protection.jpg",
+      "createdAt": "2025-11-23T15:31:33.648Z"
+    },
+    {
+      "id": "86e063e4097a7961cf23",
+      "name": "Chế phẩm sinh học",
+      "description": "Sản phẩm sinh học thân thiện môi trường, bền vững",
+      "image": "/images/categories/bio.jpg",
+      "createdAt": "2025-11-23T15:31:33.648Z"
+    },
+    {
+      "id": "c0f186c8a18337ba6234",
+      "name": "Dụng cụ & thiết bị",
+      "description": "Máy phun thuốc, dụng cụ đo lường, thiết bị nông nghiệp",
+      "image": "/images/categories/equipment.jpg",
+      "createdAt": "2025-11-23T15:31:33.648Z"
+    }
+  ],
+  "news": [
+    {
+      "id": "76e687fe4b3d3979be9e",
+      "title": "Chăm sóc cây sầu riêng từ 2 năm tuổi đến trước khi ra hoa",
+      "summary": "Hướng dẫn chi tiết giai đoạn kiến thiết cơ bản cuối - cây hoàn chỉnh thân tán và chuẩn bị sinh sản (ra hoa).",
+      "content": "\n## Chăm sóc cây sầu riêng từ 2 năm tuổi đến trước khi ra hoa\n\n### Giai đoạn phát triển\nSau khi cây sầu riêng được 2 năm tuổi trở lên, đây là giai đoạn kiến thiết cơ bản cuối – tức là cây đã hoàn chỉnh thân – tán và bắt đầu chuẩn bị sinh sản (ra hoa). Nếu chăm đúng hướng, cây sẽ bắt đầu ra hoa từ năm 3 – 4.\n\n### 1. Chăm sóc dinh dưỡng\n- **NPK cân đối**: Sử dụng NPK DOXACO 21-21-21+ME để duy trì sự phát triển ổn định\n- **Chuẩn bị ra hoa**: Chuyển sang NPK 8-52-17+ME trước ra hoa 15-20 ngày\n- **Phân hữu cơ**: Bón phân chuồng hoai mục kết hợp với phân NPK\n\n### 2. Quản lý tán lá\n- Tỉa bớt cành tạo tán thông thoáng\n- Loại bỏ cành bệnh, cành khô, cành mọc ngược\n- Giữ tán lá đủ che phủ nhưng không quá dày\n\n### 3. Tưới nước và chăm sóc đất\n- Tưới đều đặn, tránh úng ngập\n- Làm cỏ định kỳ xung quanh gốc cây\n- Bón phân theo từng giai đoạn sinh trưởng\n          ",
+      "image": "/images/news/sau-rieng-care.jpg",
+      "author": "Chuyên gia LKD",
+      "publishedAt": "2025-11-22T15:31:33.648Z",
+      "tags": [
+        "sầu riêng",
+        "chăm sóc cây",
+        "dinh dưỡng"
+      ],
+      "featured": true,
+      "createdAt": "2025-11-23T15:31:33.648Z"
+    },
+    {
+      "id": "57ff2401a9ce025b3c85",
+      "title": "NPK DOXACO - Giải pháp dinh dưỡng tổng thể cho cây trồng",
+      "summary": "Tìm hiểu về dòng sản phẩm NPK DOXACO với công thức cân đối, giúp cây trồng phát triển khỏe mạnh.",
+      "content": "\n## NPK DOXACO - Giải pháp dinh dưỡng tổng thể\n\n### Ưu điểm vượt trội\nNPK DOXACO là dòng phân bón cao cấp được nghiên cứu và sản xuất theo công nghệ hiện đại:\n\n- **Công thức cân đối**: Tỷ lệ N-P-K phù hợp cho từng giai đoạn sinh trưởng\n- **Vi lượng ME**: Bổ sung đầy đủ vi lượng cần thiết\n- **Tan hoàn toàn**: Không để lại cặn, dễ hấp thu\n- **An toàn môi trường**: Thân thiện với đất và nước\n\n### Các sản phẩm chính\n- **NPK 21-21-21+ME**: Dưỡng cây cân đối, hồi phục nhanh\n- **NPK 8-52-17+ME**: Tạo mầm khỏe, nuôi rễ mạnh\n- **NPK 15-30-15+ME**: Dưỡng bông mạnh, nuôi trái tốt\n\n### Hướng dẫn sử dụng\n- Bón gốc: 300-500g/cây trưởng thành\n- Pha nước: 2-3g/lít nước để tưới hoặc phun lá\n- Tần suất: 2-3 lần/tháng tùy theo giai đoạn sinh trưởng\n          ",
+      "image": "/images/news/npk-doxaco.jpg",
+      "author": "Kỹ thuật LKD",
+      "publishedAt": "2025-11-20T15:31:33.648Z",
+      "tags": [
+        "NPK DOXACO",
+        "phân bón",
+        "dinh dưỡng"
+      ],
+      "featured": false,
+      "createdAt": "2025-11-23T15:31:33.648Z"
+    },
+    {
+      "id": "b489ae48ef2932e0a8f9",
+      "title": "Cam kết chất lượng của LKD - Đảm bảo an toàn, hiệu quả",
+      "summary": "LKD cam kết cung cấp sản phẩm chất lượng cao, ảnh hưởng trực tiếp đến năng suất và chất lượng nông sản.",
+      "content": "\n## Cam kết chất lượng của LKD\n\n### Tầm nhìn và sứ mệnh\nTại LKD, chúng tôi hiểu rằng phân bón và thuốc bảo vệ thực vật không chỉ là vật tư đầu vào quan trọng mà còn ảnh hưởng trực tiếp đến năng suất, chất lượng nông sản và sức khỏe người tiêu dùng.\n\n### 1. Chất lượng sản phẩm\n- **Nguồn gốc rõ ràng**: Nhập khẩu từ các nhà sản xuất uy tín\n- **Kiểm tra nghiêm ngặt**: Mỗi lô hàng đều được kiểm tra chất lượng\n- **Bảo quản đúng cách**: Kho bãi hiện đại, đảm bảo chất lượng sản phẩm\n\n### 2. Dịch vụ chuyên nghiệp\n- **Tư vấn kỹ thuật**: Đội ngũ chuyên gia giàu kinh nghiệm\n- **Hỗ trợ 24/7**: Luôn sẵn sàng hỗ trợ nông dân\n- **Đào tạo sử dụng**: Hướng dẫn sử dụng đúng cách, hiệu quả\n\n### 3. Cam kết với nông dân\n- Giá cả hợp lý, cạnh tranh\n- Giao hàng nhanh chóng, đúng hẹn\n- Bảo hành chất lượng sản phẩm\n- Hỗ trợ kỹ thuật miễn phí\n\n### 4. Bảo vệ môi trường\n- Khuyến khích sử dụng sản phẩm thân thiện môi trường\n- Hướng dẫn sử dụng đúng liều lượng\n- Thu gom bao bì sau sử dụng\n          ",
+      "image": "/images/news/lkd-commitment.jpg",
+      "author": "Ban lãnh đạo LKD",
+      "publishedAt": "2025-11-16T15:31:33.648Z",
+      "tags": [
+        "LKD",
+        "cam kết chất lượng",
+        "dịch vụ"
+      ],
+      "featured": true,
+      "createdAt": "2025-11-23T15:31:33.648Z"
+    }
+  ]
+}
